@@ -1,0 +1,10 @@
+[Unit]
+Description=AB Shutter3 Bluetooth remote as media controller (~/Apps/shutter-media)
+
+[Service]
+ExecStart=%h/Apps/shutter-media/.venv/bin/python %h/Apps/shutter-media/shutter-media.py
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=default.target

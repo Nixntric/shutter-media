@@ -1,0 +1,2 @@
+# AB Shutter3 Bluetooth remote: let the logged-in user read/grab it (for ~/Apps/shutter-media)
+SUBSYSTEM=="input", KERNEL=="event*", ATTRS{name}=="AB Shutter3*", TAG+="uaccess"
