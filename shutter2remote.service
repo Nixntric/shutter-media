@@ -1,0 +1,10 @@
+[Unit]
+Description=AB Shutter3 Bluetooth remote as media controller (~/Apps/shutter2remote)
+
+[Service]
+ExecStart=%h/Apps/shutter2remote/.venv/bin/python %h/Apps/shutter2remote/shutter2remote.py
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=default.target
